@@ -13,7 +13,7 @@ share-derived functions and the custodian-bound `TerminalEraVault`;
 `RunEraFlow` accepts an optional `TerminalCustodian` for the custodian-bound
 checks.
 
-**Status:** 0.1.2. Not yet published as a Go module release.
+**Status:** 0.1.2. Tagged `v0.1.2`.
 
 ## Terminal era path
 
