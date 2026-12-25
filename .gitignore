@@ -1,0 +1,12 @@
+# Build output
+/bin/
+*.exe
+*.test
+coverage.out
+*.out
+
+# Local tooling and caches
+*.log
+__pycache__/
+*.pyc
+.DS_Store
